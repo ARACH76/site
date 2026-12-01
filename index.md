@@ -1,0 +1,13 @@
+﻿---
+title: Marchés de prédiction depuis la France
+---
+
+# Marchés de prédiction depuis la France
+
+Ce site documente l'accès aux marchés de prédiction depuis la France : ce qui est autorisé, ce qui ne l'est pas, et ce que ça coûte.
+
+## Commencer
+
+- [Polymarket en France : pourquoi le site est bloqué et comment y accéder](polymarket-france-blockage.md)
+- [Marché de prédiction : définition et fonctionnement](marche-de-prediction-definition.md)
+- [Marchés de prédiction en France : le cadre légal](marches-prediction-cadre-legal.md)
