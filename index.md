@@ -8,6 +8,7 @@ Ce site documente l'accès aux marchés de prédiction depuis la France : ce qui
 
 ## Commencer
 
-- [Polymarket en France : pourquoi le site est bloqué et comment y accéder](polymarket-france-blockage.md)
-- [Marché de prédiction : définition et fonctionnement](marche-de-prediction-definition.md)
-- [Marchés de prédiction en France : le cadre légal](marches-prediction-cadre-legal.md)
+- [Polymarket en France : pourquoi le site est bloqué et comment y accéder](polymarket-france-blockage.html)
+- [Marché de prédiction : définition et fonctionnement](marche-de-prediction-definition.html)
+- [Marchés de prédiction en France : le cadre légal](marches-prediction-cadre-legal.html)
+

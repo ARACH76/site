@@ -57,7 +57,7 @@ C'est la voie la plus utilisée. Un serveur hors de France, une adresse de sorti
 
 ### Les plateformes agréées à l'étranger
 
-Certaines acceptent des résidents français après un contrôle d'identité complet. Leur statut varie d'un pays à l'autre et bouge vite. La situation allemande, italienne, espagnole et néerlandaise est restrictive, la Belgique a inscrit Polymarket sur liste noire, et la tendance européenne est au resserrement. [LIEN VERS plateformes-accessibles-france.md]
+Certaines acceptent des résidents français après un contrôle d'identité complet. Leur statut varie d'un pays à l'autre et bouge vite. La situation allemande, italienne, espagnole et néerlandaise est restrictive, la Belgique a inscrit Polymarket sur liste noire, et la tendance européenne est au resserrement. [voir plateformes-accessibles-france](plateformes-accessibles-france.html)
 
 ### Les interfaces alternatives
 
@@ -67,7 +67,7 @@ Des front-ends tiers et des agrégateurs s'appuient sur les mêmes contrats Poly
 
 Un point que les guides oublient systématiquement : sur Polymarket, tu ne déposes pas d'euros. Tu déposes des USDC sur Polygon, et tu retires des USDC. La conversion en euros se fait après, par une plateforme d'échange ou de gré à gré.
 
-Ça implique un compte sur une plateforme qui accepte les virements européens, et une comptabilité séparée des entrées et des sorties. La fiscalité française sur ce type de gains n'est pas tranchée : c'est un sujet à part entière. [LIEN VERS retirer-gains-polymarket.md] [LIEN VERS fiscalite-marches-prediction.md]
+Ça implique un compte sur une plateforme qui accepte les virements européens, et une comptabilité séparée des entrées et des sorties. La fiscalité française sur ce type de gains n'est pas tranchée : c'est un sujet à part entière. [voir retirer-gains-polymarket](retirer-gains-polymarket.html) [voir fiscalite-marches-prediction](fiscalite-marches-prediction.html)
 
 ## Faut-il y aller ?
 
@@ -83,3 +83,4 @@ Le point à retenir : tu ne choisis pas entre légal et illégal. Tu choisis ent
 2. [PAGE ANJ SUR LES PLATEFORMES DE MARCHÉS DE PRÉDICTION, lien]
 3. [ARTICLE LE MONDE, 21/08/2026, lien]
 4. [SOURCE DU CHIFFRE 578 751, lien]
+
