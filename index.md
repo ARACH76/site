@@ -12,3 +12,4 @@ Ce site documente l'accès aux marchés de prédiction depuis la France : ce qui
 - [Polymarket bloqué : les alternatives réelles](polymarket-bloque-alternatives.html)
 - [Marché de prédiction : définition et fonctionnement](marche-de-prediction-definition.html)
 - [Marchés de prédiction en France : le cadre légal](marches-prediction-cadre-legal.html)
+- [VPN et marchés de prédiction : ce que tu risques vraiment](vpn-marches-prediction-risques.html)
