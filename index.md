@@ -14,3 +14,4 @@ Ce site documente l'accès aux marchés de prédiction depuis la France : ce qui
 - [Marchés de prédiction en France : le cadre légal](marches-prediction-cadre-legal.html)
 - [VPN et marchés de prédiction : ce que tu risques vraiment](vpn-marches-prediction-risques.html)
 - [Kalshi depuis la France : ce qui marche, ce qui bloque](kalshi-france.html)
+- [Fiscalité des marchés de prédiction en France](fiscalite-marches-prediction.html)
